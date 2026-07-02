@@ -1,0 +1,12 @@
+.build-xc/
+.build/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+.DS_Store
+.phase4-deferred/
+
+# derived data / archive build outputs
+.build-xc/
+.build-archive/
+.build-rel/
